@@ -1,5 +1,8 @@
 Welcome to the project-1 wiki!
 
+## Google Places API key:
+AIzaSyDYhBIEWcLXXYytMhmZo0qT1VcV7a-HoBI
+
 ## Google Static Maps API key:
 AIzaSyC5-xrJHp3Hd6t-VNNo3yU2mjCm9jmtAXk
 
